@@ -54,3 +54,5 @@ app.*.map.json
 # AI 지침·훅 (공개 저장소라 올리지 않음)
 CLAUDE.md
 .claude/
+AGENTS.md
+.codex/
